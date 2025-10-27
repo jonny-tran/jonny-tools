@@ -7,32 +7,62 @@ node_modules
 
 # Local env files
 .env
-.env.local
+.env*.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # Testing
 coverage
+.nyc_output
 
 # Turbo
 .turbo
 
 # Vercel
 .vercel
+*.vercel
+
+# Next.js (Frontend)
+.next
+out
+next-env.d.ts
+
+# NestJS (Backend)
+dist
+build
 
 # Build Outputs
-.next/
-out/
-build
 dist
-
+build
+*.tsbuildinfo
 
 # Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDEs and editors
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
 
 # Misc
 .DS_Store
 *.pem
+
+# Temporary folders
+tmp/
+temp/
